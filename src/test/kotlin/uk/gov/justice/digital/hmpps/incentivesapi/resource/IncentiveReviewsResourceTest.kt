@@ -240,7 +240,7 @@ class IncentiveReviewsResourceTest : IncentiveLevelResourceTestBase() {
                 "negativeBehaviours": 3,
                 "hasAcctOpen": true,
                 "isNewToPrison": false,
-                "nextReviewDate": ${timeNow.toLocalDate().plusYears(1).minusDays(2)},
+                "nextReviewDate": "${timeNow.toLocalDate().plusYears(1).minusDays(2)}",
                 "daysSinceLastReview": 2
               },
               {
@@ -253,7 +253,7 @@ class IncentiveReviewsResourceTest : IncentiveLevelResourceTestBase() {
                 "negativeBehaviours": 3,
                 "hasAcctOpen": false,
                 "isNewToPrison": false,
-                "nextReviewDate": ${timeNow.toLocalDate().plusYears(1).minusDays(1)},
+                "nextReviewDate": "${timeNow.toLocalDate().plusYears(1).minusDays(1)}",
                 "daysSinceLastReview": 1
               },
               {
@@ -266,7 +266,7 @@ class IncentiveReviewsResourceTest : IncentiveLevelResourceTestBase() {
                 "negativeBehaviours": 2,
                 "hasAcctOpen": false,
                 "isNewToPrison": false,
-                "nextReviewDate": ${timeNow.toLocalDate().plusYears(1)},
+                "nextReviewDate": "${timeNow.toLocalDate().plusYears(1)}",
                 "daysSinceLastReview": 0
               }
             ],
@@ -327,7 +327,7 @@ class IncentiveReviewsResourceTest : IncentiveLevelResourceTestBase() {
                 "negativeBehaviours": 3,
                 "hasAcctOpen": true,
                 "isNewToPrison": false,
-                "nextReviewDate": ${timeNow.toLocalDate().plusYears(1).minusDays(2)},
+                "nextReviewDate": "${timeNow.toLocalDate().plusYears(1).minusDays(2)}",
                 "daysSinceLastReview": 2
               },
               {
@@ -340,7 +340,7 @@ class IncentiveReviewsResourceTest : IncentiveLevelResourceTestBase() {
                 "negativeBehaviours": 3,
                 "hasAcctOpen": false,
                 "isNewToPrison": false,
-                "nextReviewDate": ${timeNow.toLocalDate().plusYears(1).minusDays(1)},
+                "nextReviewDate": "${timeNow.toLocalDate().plusYears(1).minusDays(1)}",
                 "daysSinceLastReview": 1
               },
               {
@@ -353,7 +353,7 @@ class IncentiveReviewsResourceTest : IncentiveLevelResourceTestBase() {
                 "negativeBehaviours": 2,
                 "hasAcctOpen": false,
                 "isNewToPrison": false,
-                "nextReviewDate": ${timeNow.toLocalDate().plusYears(1)},
+                "nextReviewDate": "${timeNow.toLocalDate().plusYears(1)}",
                 "daysSinceLastReview": 0
               }
             ],

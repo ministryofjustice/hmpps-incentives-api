@@ -147,7 +147,7 @@ class ManageIncentiveReviewsResourceTest : IncentiveLevelResourceTestBase() {
         """
         {
           "bookingId": $bookingId,
-          "prisonerNumber": $prisonerNumber,
+          "prisonerNumber": "$prisonerNumber",
           "daysSinceReview": 1,
           "iepDate": "$lastReviewTime",
           "iepLevel": "Enhanced",
@@ -155,10 +155,10 @@ class ManageIncentiveReviewsResourceTest : IncentiveLevelResourceTestBase() {
           "nextReviewDate": "$nextReviewDate",
           "iepDetails": [
             {
-              "prisonerNumber": $prisonerNumber,
+              "prisonerNumber": "$prisonerNumber",
               "bookingId": $bookingId,
               "iepDate": "$lastReviewTime",
-              "agencyId": $prisonId,
+              "agencyId": "$prisonId",
               "iepLevel": "Enhanced",
               "iepCode": "ENH",
               "comments": "A different comment",
@@ -167,10 +167,10 @@ class ManageIncentiveReviewsResourceTest : IncentiveLevelResourceTestBase() {
               "auditModuleName": "INCENTIVES_API"
             },
             {
-              "prisonerNumber": $prisonerNumber,
+              "prisonerNumber": "$prisonerNumber",
               "bookingId": $bookingId,
               "iepDate": "$previousReviewTime",
-              "agencyId": $prisonId,
+              "agencyId": "$prisonId",
               "iepLevel": "Basic",
               "iepCode": "BAS",
               "comments": "Basic Level",
