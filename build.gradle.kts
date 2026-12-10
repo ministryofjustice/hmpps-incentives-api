@@ -6,8 +6,8 @@ import uk.gov.justice.digital.hmpps.gradle.RevealSecretsTask
 
 plugins {
   id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.2"
-  kotlin("plugin.jpa") version "2.4.21"
-  kotlin("plugin.spring") version "2.4.21"
+  kotlin("plugin.jpa") version "2.5.0"
+  kotlin("plugin.spring") version "2.5.0"
   id("org.springdoc.openapi-gradle-plugin") version "2.1.0"
   id("jacoco")
   id("org.sonarqube") version "7.6.0.18749"
@@ -66,10 +66,10 @@ dependencies {
   runtimeOnly("org.postgresql:postgresql:42.7.15")
 
   // Shedlock dependencies
-  implementation("net.javacrumbs.shedlock:shedlock-spring:7.11.0")
-  implementation("net.javacrumbs.shedlock:shedlock-provider-r2dbc:7.11.0")
+  implementation("net.javacrumbs.shedlock:shedlock-spring:7.12.0")
+  implementation("net.javacrumbs.shedlock:shedlock-provider-r2dbc:7.12.0")
 
-  implementation("org.springdoc:springdoc-openapi-starter-webflux-ui:3.2.0")
+  implementation("org.springdoc:springdoc-openapi-starter-webflux-ui:3.2.1")
 
   implementation("io.opentelemetry:opentelemetry-extension-kotlin:1.68.0")
   implementation("io.opentelemetry.instrumentation:opentelemetry-instrumentation-annotations:2.34.0")
@@ -82,12 +82,12 @@ dependencies {
   implementation("com.pauldijou:jwt-core_2.11:5.0.0")
 
   testImplementation("uk.gov.justice.service.hmpps:hmpps-kotlin-spring-boot-starter-test:3.1.0")
-  testImplementation("uk.gov.justice.service.hmpps:hmpps-subject-access-request-test-support:2.10.0")
+  testImplementation("uk.gov.justice.service.hmpps:hmpps-subject-access-request-test-support:2.11.0")
   testImplementation("org.springframework.boot:spring-boot-starter-data-r2dbc-test")
   testImplementation("org.springframework.boot:spring-boot-starter-security-test")
   testImplementation("org.springframework.boot:spring-boot-starter-webclient-test")
   testImplementation("org.springframework.boot:spring-boot-starter-webflux-test")
-  testImplementation("org.awaitility:awaitility-kotlin:4.3.0")
+  testImplementation("org.awaitility:awaitility-kotlin:4.4.0")
   testImplementation("org.mockito:mockito-inline:5.2.0")
   testImplementation("io.swagger.parser.v3:swagger-parser-v3:2.1.49") {
     exclude(group = "io.swagger.core.v3")
