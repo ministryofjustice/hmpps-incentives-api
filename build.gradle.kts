@@ -5,9 +5,9 @@ import uk.gov.justice.digital.hmpps.gradle.PortForwardRedisTask
 import uk.gov.justice.digital.hmpps.gradle.RevealSecretsTask
 
 plugins {
-  id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.5"
-  kotlin("plugin.jpa") version "2.4.21"
-  kotlin("plugin.spring") version "2.4.21"
+  id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.6"
+  kotlin("plugin.jpa") version "2.5.0"
+  kotlin("plugin.spring") version "2.5.0"
   id("org.springdoc.openapi-gradle-plugin") version "2.1.0"
   id("jacoco")
   id("org.sonarqube") version "7.6.0.18749"
